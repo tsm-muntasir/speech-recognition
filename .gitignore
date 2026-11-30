@@ -63,3 +63,6 @@ dist/
 *.onnx
 *.pkl
 *.joblib
+# Dataset
+dataset/
+data/
